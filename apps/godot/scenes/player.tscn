@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_4k7ot"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ship"]
+size = Vector3(3.2, 1.8, 5.8)
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_4k7ot")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.1, 0)
+shape = SubResource("BoxShape3D_ship")
+
+[node name="Visuals" type="Node3D" parent="."]
+
+[node name="Head" type="Node3D" parent="."]
+position = Vector3(0, 0.2, -0.18)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+current = true
+near = 0.05
+fov = 70.0
+
+[node name="GroundProbe" type="RayCast3D" parent="."]
+target_position = Vector3(0, -120, 0)
+enabled = true

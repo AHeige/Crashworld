@@ -1,0 +1,50 @@
+- generic [ref=e3]:
+  - generic:
+    - generic:
+      - generic: Pilgrim Wreck
+      - heading "Sever the burning cable." [level=1]
+      - paragraph: Cognitive recovery unstable. Kill the arcing cable before it kills the chair.
+    - generic:
+      - generic:
+        - generic: Health
+        - strong: "100"
+      - generic:
+        - generic: Suit Power
+        - strong: "69"
+      - generic:
+        - generic: Exposure
+        - strong: "0"
+      - generic:
+        - generic: Tool
+        - strong: Hands
+      - generic:
+        - generic: Shelter
+        - strong: cockpit
+    - generic:
+      - generic: Sever the burning cable
+      - generic: A whipped power line spits arcs across the pilot couch.
+    - generic:
+      - generic: AI
+      - heading "Wake" [level=2]
+      - paragraph: Wind howls through torn seals. Weak utility lights struggle against red emergency spill.
+    - generic:
+      - generic: Ship Status
+      - generic:
+        - generic: Emergency Power
+        - strong: damaged
+      - generic:
+        - generic: Life Support
+        - strong: damaged
+      - generic:
+        - generic: Fabricator Bench
+        - strong: offline
+      - generic:
+        - generic: Deep-band Comms
+        - strong: offline
+      - generic: WASD move · Mouse look · Click tool · E interact · Q save · L load · 1-4 tools
+      - generic: Sever the burning cable
+    - generic:
+      - generic:
+        - generic: Crash Wake
+        - heading "Click to wake inside the wreck." [level=2]
+        - paragraph: No music. Just wind, stress, static, and whatever is still alive out there.
